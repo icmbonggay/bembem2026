@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy New Year, bembemmm!</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1B2FBF">
+  <link rel="icon" type="image/svg+xml" href="assets/images/bow-red.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <main class="stage" id="stage">
+
+    <!-- Background -->
+    <div class="daylight" id="daylight" aria-hidden="true"></div>
+    <div class="gingham" aria-hidden="true"></div>
+    <div class="lace" aria-hidden="true"></div>
+    <canvas class="fireworks" id="fireworks" aria-hidden="true"></canvas>
+
+    <!-- Greeting and countdown -->
+    <header class="greeting" id="greeting">
+      <h1 class="greeting__title">
+        <span class="greeting__line"><img class="bow bow--wide" src="assets/images/bow-blue.svg" alt=""
+            draggable="false">Happy New Year,</span>
+        <span class="greeting__line"><img class="bow bow--small" src="assets/images/bow-blue.svg" alt=""
+            draggable="false">my babyyy!<img class="bow bow--end" src="assets/images/bow-blue.svg" alt=""
+            draggable="false"></span>
+      </h1>
+      <p class="greeting__note" id="countdown"><span class="greeting__clock" id="clock">00:00:00</span> until 2027</p>
+      <p class="greeting__note" id="arrived" hidden>It’s 2027!</p>
+    </header>
+
+    <!-- Photos that orbit the envelope -->
+    <div class="photos">
+      <div class="photo">
+        <div class="stamp stamp--tall"><img src="assets/images/01-restaurant.jpg"
+            alt="The two of us side by side at a restaurant table with three plates of food" draggable="false"></div>
+      </div>
+      <div class="photo">
+        <div class="stamp stamp--wide"><img src="assets/images/02-silly-faces.jpg"
+            alt="A tilted selfie, both of us making faces indoors" draggable="false"></div>
+      </div>
+      <div class="photo">
+        <div class="stamp stamp--tall"><img class="crop-low" src="assets/images/03-waterfall.jpg"
+            alt="The two of us in a park in front of a small waterfall and red flowers" draggable="false"></div>
+      </div>
+      <div class="photo">
+        <div class="stamp stamp--tall"><img class="crop-lowest" src="assets/images/04-thumbs-up.jpg"
+            alt="The two of us smiling outside a shop, one thumb up" draggable="false"></div>
+      </div>
+      <div class="photo">
+        <div class="stamp stamp--wide"><img src="assets/images/05-blue-sky.jpg"
+            alt="A low-angle selfie of us under a clear blue sky" draggable="false"></div>
+      </div>
+      <div class="photo">
+        <div class="stamp stamp--tall"><img class="crop-low" src="assets/images/06-pixel-sunglasses.jpg"
+            alt="A selfie of us, one of us in pixel sunglasses" draggable="false"></div>
+      </div>
+      <div class="photo">
+        <div class="stamp stamp--tall"><img src="assets/images/07-flexing.jpg"
+            alt="The two of us flexing for the camera" draggable="false"></div>
+      </div>
+      <div class="photo">
+        <div class="stamp stamp--tall"><img class="crop-lowest" src="assets/images/08-sunny-selfie.jpg"
+            alt="A sunny selfie of us, one hand reaching for the camera" draggable="false"></div>
+      </div>
+      <div class="photo">
+        <div class="stamp stamp--tall"><img src="assets/images/09-sky-between-us.jpg"
+            alt="Our faces at the top and bottom of the frame with blue sky between us" draggable="false"></div>
+      </div>
+    </div>
+
+    <!-- Envelope -->
+    <button class="envelope" id="envelope" type="button" aria-expanded="false" aria-controls="letter"
+      aria-label="Open your letter">
+      <span class="envelope__back"></span>
+      <span class="envelope__paper"></span>
+      <svg class="envelope__front" viewBox="0 0 348 228" aria-hidden="true">
+        <path d="M0 6 L174 132 L348 6 V220 Q348 228 340 228 H8 Q0 228 0 220 Z" fill="#FFFFFF" />
+        <path d="M3 225 L150 112 Q174 96 198 112 L345 225" fill="#F7FBFC" stroke="#1B2FBF" stroke-opacity=".28"
+          stroke-width="1.2" />
+      </svg>
+      <span class="envelope__flap" id="flap">
+        <svg viewBox="0 0 348 146" aria-hidden="true">
+          <path d="M8 0 H340 Q348 0 346 8 L190 136 Q174 148 158 136 L2 8 Q0 0 8 0 Z" fill="#FFFFFF" stroke="#1B2FBF"
+            stroke-opacity=".28" stroke-width="1.2" stroke-linejoin="round" />
+          <path d="M24 12 H324 L184 126 Q174 134 164 126 Z" fill="none" stroke="#1B2FBF" stroke-opacity=".2"
+            stroke-width="1" stroke-dasharray="1 5" stroke-linecap="round" />
+        </svg>
+      </span>
+      <span class="envelope__seal" id="seal"><img src="assets/images/bow-red.svg" alt="" draggable="false"></span>
+    </button>
+
+    <div class="cta" id="cta">
+      <button class="btn btn--open" id="open-letter" type="button">Open your letter</button>
+    </div>
+
+    <!-- Letter -->
+    <article class="letter" id="letter" tabindex="-1" aria-label="A letter for you">
+      <img class="letter__bow" src="assets/images/bow-red.svg" alt="" draggable="false">
+      <div class="letter__body">
+        <h2 class="letter__greeting">To my bembem,</h2>
+        <p class="letter__shout">HAPPY HAPPY HAPPY NEW YEAR</p>
+        <p class="letter__text">Thank you for making my 2026 truly special. I'm so blessed to have found my best friend,
+          my wife, and sometimes, my biggest enemy, all in one person. I wouldn't have it any other way. I'm so happy
+          that I get to grow alongside you year after year and experience everything life has to offer together. I look
+          forward to all the memories we'll make, the challenges we'll overcome, the places we'll go, and all the little
+          moments in between. I hope we never stop learning from each other, growing together, and finding new reasons
+          to fall in love with one another. No matter what this new year brings, I know that having you by my side will
+          make everything a little more worthwhile. Here's to another year of loving, laughing, annoying each other, and
+          figuring life out together.</p>
+        <p class="letter__text letter__text--balanced">I love you so much!&nbsp;💙</p>
+        <button class="btn btn--fold" id="fold-letter" type="button">Fold the letter</button>
+      </div>
+    </article>
+
+  </main>
+</body>
+
+</html>
